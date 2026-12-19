@@ -22,6 +22,7 @@
 	},
 	"Description": "Event annotations for p300 task (NonTarget, Target).",
 	"StimulusPresentation": {
+		"SoftwareName": "BCI2000",
 		"StimulusType": "flash / famous face overlay",
 		"StimulusModalities": [
 			"visual"
